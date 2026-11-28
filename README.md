@@ -1,1 +1,1 @@
-# Information-Theory-Final-Project
+# Huffman-based file compressor
