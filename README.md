@@ -1,1 +1,0 @@
-# Huffman-based file compressor
